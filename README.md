@@ -6,7 +6,7 @@
 - pytest
 - selenium
 - reqests 
- _sqlalchemy_
+- _sqlalchemy_
 
 
 ### Полезные ссылки:
