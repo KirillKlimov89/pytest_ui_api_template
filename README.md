@@ -10,4 +10,5 @@
 
 
 ### Полезные ссылки:
-[подсказка по markdown] (https://www.markdownguide.org/cheat-sheet/)
+[Подсказка по markdown] (https://www.markdownguide.org/cheat-sheet/)
+[Генератор файла .gitignore] (https://www.toptal.com/developers/gitignore)
